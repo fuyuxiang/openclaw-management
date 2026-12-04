@@ -22,5 +22,5 @@
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.8.2"
   },
-  "license": "PolyForm-Noncommercial-1.0.0"
+  "license": "AGPL-3.0-only"
 }
